@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Kızmat jönündö",
-   "kh1": "Iradenergo Kyzyl-Adyr suu saktagychyndagy jüzgön kün stantsiyasyn izildeyt",
-   "kh2": "«Emneni ala kirsem bolot?»: joloochulardın chekterin emi saytta teksherse bolot",
-   "kh3": "Jañı inspektorlor kursun bütüp, posttorgo jönöshtü"
+   "kh1": "Bajy kyzmaty 2026-jyly 4,7 milliard som jyynayt, planga karaganda 200 million köp",
+   "kh2": "Customs Service: Talas terminaldarynda tartip özgörgön jok",
+   "kh3": "Iradenergo Kyzyl-Adyr suu saktagychyndagy jüzgön kün stantsiyasyn izildeyt"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О Службе",
-   "kh1": "«Ирадэнерго» изучит возможность плавучей солнечной электростанции на Кызыл-Адырском водохранилище",
-   "kh2": "«Что можно ввезти?»: нормы для пассажиров теперь можно проверить на сайте",
-   "kh3": "Новые инспекторы завершили обучение и направлены на посты"
+   "kh1": "Таможенная служба ожидает в 2026 году 4,7 млрд сомов, на 200 млн больше плана",
+   "kh2": "Таможенная служба: порядок работы терминалов Таласа не меняется",
+   "kh3": "«Ирадэнерго» изучит возможность плавучей солнечной электростанции на Кызыл-Адырском водохранилище"
   }
  }
 });
